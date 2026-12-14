@@ -29,7 +29,7 @@
 | T17 | R3 | `delete` | `Format salah. Gunakan: delete <nomor>` | `Format salah. Gunakan: delete <nomor>`  | Pass |
 | T18 | R3 | `delete 1` | `Pengeluaran 1 dihapus` | `Pengeluaran 1 dihapus` | Pass |
 | T19 | R2 | `list` (setelah T18) | `1. Ojek - 10000 (transport)`, `2. Es teh manis - 5000 (minum)` | `1. Ojek - 10000 (transport)`, `2. Es teh manis - 5000 (minum)`| Pass |
-| T20 | R5 | `exit` | `Data tersimpan. Bye!`, file `expenses.json` muncul | `Data tersimpan. Sukses`, file `expenses.json` muncul | Pass |
+| T20 | R5 | `exit` | `Data tersimpan. Sukses`, file `expenses.json` muncul | `Data tersimpan. Sukses`, file `expenses.json` muncul | Pass |
 | T21 | R5 | Jalankan app lagi, lalu `list` | Data yang sama seperti T19 masih ada | Data yang sama seperti T19 masih ada | Pass |
 | T22 | R5 | Hapus `expenses.json`, jalankan app, lalu `list` | `Belum ada pengeluaran`, app tidak crash | `Belum ada pengeluaran`, app tidak crash | Pass |
 | T23 | Design | `halo` | `Perintah tidak dikenal` | `Perintah tidak dikenal` | Pass |

@@ -59,7 +59,7 @@ Total: 25000
 > delete 1
 Pengeluaran 1 dihapus
 > exit
-Data tersimpan. Bye!
+Data tersimpan. Sukses
 ```
 
 ## Struktur Repository
