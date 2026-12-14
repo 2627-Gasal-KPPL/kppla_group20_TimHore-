@@ -53,11 +53,11 @@ Pengeluaran 2 ditambahkan: Ojek
 1. Nasi goreng - 15000 (makan)
 2. Ojek - 10000 (transport)
 > total
-Total: 25000
 makan: 15000
 transport: 10000
-> delete 9
-Pengeluaran tidak ditemukan
+Total: 25000
+> delete 1
+Pengeluaran 1 dihapus
 > exit
 Data tersimpan. Bye!
 ```
